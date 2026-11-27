@@ -1,8 +1,6 @@
-# FUTURE_FS_03 — Local Business Website & Live Pitch Project
+# Local Business Website & Live Pitch Project
 
-Future Interns — Full Stack Web Development Internship, Task 3 (2026)
-
-A professional website for a local business, built to help the business look more professional, attract customers, increase trust, and grow online — plus a live pitch kit for presenting it to the owner.
+A professional website I built for a local business, to help the business look more professional, attract customers, increase trust, and grow online — plus a live pitch kit for presenting it to the owner.
 
 ## Demo business (replace before pitching)
 
@@ -58,7 +56,7 @@ The pitch focuses on benefits, not technical terms: how the website helps the bu
 ## Project structure
 
 ```
-FUTURE_FS_03/
+local-business-website/
 ├── index.html          # Local business website + Live Pitch Kit (exported, self-contained)
 ├── README.md           # This file
 ```
@@ -69,8 +67,8 @@ The exported `index.html` is a self-contained build of the website, with its ass
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/princekushwah140-coder/FUTURE_FS_03.git
-   cd FUTURE_FS_03
+   git clone https://github.com/princekushwah140-coder/local-business-website.git
+   cd local-business-website
    ```
 2. Open `index.html` in a browser, or serve it locally:
    ```bash
@@ -87,7 +85,7 @@ Deploy the contents of this repository as a static site on any static host (for 
 For GitHub Pages:
 1. Go to Settings → Pages in this repository
 2. Choose Deploy from a branch, branch `main`, folder `/ (root)`
-3. Save — your site will be live at `https://princekushwah140-coder.github.io/FUTURE_FS_03/`
+3. Save — your site will be live at `https://princekushwah140-coder.github.io/local-business-website/`
 
 ## How to pitch it
 
@@ -95,19 +93,7 @@ For GitHub Pages:
 2. Understand what it sells, who its customers are, and what customers usually ask for
 3. Show the demo via the live link or screenshots
 4. Use the pitch script and WhatsApp message in the Pitch Kit, focusing on benefits
-5. Share screenshots or a demo video on LinkedIn and tag Future Interns
-
-## Internship
-
-- Organisation: Future Interns
-- Domain: Full Stack Web Development
-- Task: Task 3 — Local Business Website & Live Pitch Project
-- Track code: FS
-- Repository name format: FUTURE_FS_03
-
-Related tasks:
-- Task 1 — Personal Professional Portfolio Website — `FUTURE_FS_01`
-- Task 2 — Client Lead Management System, Mini CRM — `FUTURE_FS_02`
+5. Share screenshots or a demo video on LinkedIn
 
 ## Contact
 
